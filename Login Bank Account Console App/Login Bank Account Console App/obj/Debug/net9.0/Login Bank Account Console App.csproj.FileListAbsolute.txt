@@ -1,0 +1,14 @@
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.GeneratedMSBuildEditorConfig.editorconfig
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.AssemblyInfoInputs.cache
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.AssemblyInfo.cs
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.csproj.CoreCompileInputs.cache
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/bin/Debug/net9.0/Login Bank Account Console App
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/bin/Debug/net9.0/Login Bank Account Console App.deps.json
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/bin/Debug/net9.0/Login Bank Account Console App.runtimeconfig.json
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/bin/Debug/net9.0/Login Bank Account Console App.dll
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/bin/Debug/net9.0/Login Bank Account Console App.pdb
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.dll
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/refint/Login Bank Account Console App.dll
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.pdb
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/Login Bank Account Console App.genruntimeconfig.cache
+/Users/asifhajizade/Desktop/bpa202/Current/Login Bank Account Console App/Login Bank Account Console App/obj/Debug/net9.0/ref/Login Bank Account Console App.dll
